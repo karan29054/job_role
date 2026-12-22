@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Environment
+.env
+backend/.env
+frontend/.env.local
+
+# Database & uploads
+*.db
+*.sqlite3
+backend/uploads/resumes/*
+!backend/uploads/resumes/.gitkeep
+
+# Node
+node_modules/
+frontend/dist/
+frontend/build/
+npm-debug.log*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
